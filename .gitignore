@@ -1,0 +1,13 @@
+# Datos crudos y pesados
+/data/raw/
+*.csv
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Entornos y caches
+__pycache__/
+*.pyc
+.vscode/
+.env

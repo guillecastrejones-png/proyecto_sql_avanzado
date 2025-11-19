@@ -1,0 +1,12 @@
+# Datos crudos
+/data/raw/
+
+# MacOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Python cache (para futuros proyectos)
+__pycache__/
+*.pyc
